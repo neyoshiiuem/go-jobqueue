@@ -1,0 +1,13 @@
+# Binaries
+/emailer
+*.exe
+*.test
+*.out
+
+# Coverage
+coverage.*
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
